@@ -1,0 +1,11 @@
+# [1497C1] k-LCM (easy version)
+
+- **Contest:** 1497
+- **Problem:** C1
+- **Rating:** 1200
+- **Tags:** constructive algorithms, math
+- **Language:** C++14 (GCC 6-32)
+- **Runtime:** 93ms
+- **Memory:** 0.0MB
+- **Link:** https://codeforces.com/contest/1497/problem/C1
+- **Submission:** https://codeforces.com/contest/1497/submission/110219081
